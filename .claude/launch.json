@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "card-game",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["server.py"],
+      "cwd": "game",
+      "port": 5500
+    },
+    {
+      "name": "death-dice-v2",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["server.py"],
+      "cwd": "v2",
+      "port": 5501
+    }
+  ]
+}

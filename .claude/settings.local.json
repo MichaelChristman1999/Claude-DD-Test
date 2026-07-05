@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\Nova\\\\Desktop\\\\Claude DD Test\\\\game\\\\.claude\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Nova\\\\Desktop\\\\Claude DD Test\\\\.claude\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\Nova\\\\Desktop\\\\Claude DD Test\\\\game\\\\assets\\\\cards\\\\DD Character V7\")",
+      "Bash(Select-Object Name, Length)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(python -c ' *)",
+      "PowerShell($r = Invoke-WebRequest -Uri 'http://127.0.0.1:5500/index.html' -UseBasicParsing -TimeoutSec 5; $r.StatusCode)"
+    ]
+  }
+}
